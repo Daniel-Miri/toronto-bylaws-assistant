@@ -1,4 +1,4 @@
-# AI-Eng-Project
+# toronto-bylaws-assistant
 AI engineering bootcamp project
 ## WHo it's for 
 for AI engineers
