@@ -1,6 +1,7 @@
 from pathlib import Path
 
 
+# Loads all .txt files from a folder into a list of dictionaries containing each file's name and text.
 def load_documents(folder: str = "documents") -> list[dict[str, str]]:
     docs_dir = Path(folder)
     if not docs_dir.exists():
