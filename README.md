@@ -1,5 +1,5 @@
 # toronto-bylaws-assistant
-AI engineering bootcamp project
+It reads the docs from the city of Toronto and provides bylaws
 ## WHo it's for 
 for AI engineers
 
