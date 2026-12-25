@@ -1,0 +1,52 @@
+[
+  {
+    "question": "How many hours after a snowfall do I have to clear snow and ice from the sidewalk in front of my house?",
+    "answer": "Within 12 hours after the fall of snow, rain, or hail has ceased, unless the City has undertaken sidewalk clearing responsibility at that location.",
+    "source": "snow-removal.txt"
+  },
+  {
+    "question": "How long do I have to clear snow and ice from my private driveway, steps, and walkways?",
+    "answer": "Within 24 hours of a snowfall.",
+    "source": "snow-removal.txt"
+  },
+  {
+    "question": "Can I shovel snow from my driveway onto the street or sidewalk?",
+    "answer": "No, moving snow or ice from private property onto a highway, sidewalk, or laneway is prohibited.",
+    "source": "snow-removal.txt"
+  },
+  {
+    "question": "At what height is a private tree's trunk diameter measured to check if it is protected?",
+    "answer": "1.4 metres above ground level (or along/at right angles to the stem for angled or sloped trees).",
+    "source": "trees.txt"
+  },
+  {
+    "question": "How many days do I have to appeal a refused tree permit to community council?",
+    "answer": "Within 14 days of the date of refusal by submitting a written request.",
+    "source": "trees.txt"
+  },
+  {
+    "question": "What is the minimum and maximum fine for contravening the Trees chapter?",
+    "answer": "A minimum fine of $500 and a maximum fine of $100,000 per tree (plus a potential special fine of $100,000).",
+    "source": "trees.txt"
+  },
+  {
+    "question": "What is the weight limit for a large (240-litre) garbage or recycling bin?",
+    "answer": "100 kg gross weight.",
+    "source": "waste-collection.txt"
+  },
+  {
+    "question": "When can I put out garbage and recycling for daytime collection?",
+    "answer": "No earlier than 8:00 p.m. the day before collection and no later than 7:00 a.m. on the day of collection.",
+    "source": "waste-collection.txt"
+  },
+  {
+    "question": "Do I need a building permit to add a secondary suite or basement apartment in Toronto?",
+    "answer": "Not in my documents",
+    "source": null
+  },
+  {
+    "question": "What is the application fee for a ravine protection permit under Chapter 658?",
+    "answer": "Not in my documents",
+    "source": null
+  }
+]
