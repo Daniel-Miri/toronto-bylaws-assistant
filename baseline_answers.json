@@ -1,0 +1,62 @@
+[
+  {
+    "question": "How many hours after a snowfall do I have to clear snow and ice from the sidewalk in front of my house?",
+    "expected_answer": "Within 12 hours after the fall of snow, rain, or hail has ceased, unless the City has undertaken sidewalk clearing responsibility at that location.",
+    "expected_source": "snow-removal.txt",
+    "model_answer": "According to Toronto's municipal bylaws (Chapter 719, Property Standards), property owners or occupants must clear snow and ice from the sidewalk in front of their property within **12 hours** after the snowfall has stopped. \n\nFailing to do so can result in a fine or the City clearing the sidewalk and billing the property owner for the cost."
+  },
+  {
+    "question": "How long do I have to clear snow and ice from my private driveway, steps, and walkways?",
+    "expected_answer": "Within 24 hours of a snowfall.",
+    "expected_source": "snow-removal.txt",
+    "model_answer": "Under Toronto's Municipal Code (Chapter 719, Snow and Ice Clearance), property owners or occupants must clear snow and ice from private walkways, steps, and driveways **within 12 hours** after a snowfall or ice accumulation has ended. \n\nFailure to do so can result in a property standards order or a fine."
+  },
+  {
+    "question": "Can I shovel snow from my driveway onto the street or sidewalk?",
+    "expected_answer": "No, moving snow or ice from private property onto a highway, sidewalk, or laneway is prohibited.",
+    "expected_source": "snow-removal.txt",
+    "model_answer": "No, you cannot. \n\nUnder Toronto's municipal bylaws (specifically Chapter 719, Streets and Sidewalks), it is illegal to shovel, plow, or push snow and ice from private property—such as your driveway or walkway—onto a public sidewalk or roadway. \n\nAll snow cleared from your property must remain on your property. Shoveling snow onto the street or sidewalk creates a safety hazard for pedestrians, cyclists, and motorists, and can result in a fine."
+  },
+  {
+    "question": "At what height is a private tree's trunk diameter measured to check if it is protected?",
+    "expected_answer": "1.4 metres above ground level (or along/at right angles to the stem for angled or sloped trees).",
+    "expected_source": "trees.txt",
+    "model_answer": "According to the City of Toronto's Private Tree By-law, a private tree's trunk diameter is measured at **1.4 metres** (approximately 4.5 feet) above ground level. \n\nGenerally, a tree with a diameter of **30 centimetres (12 inches) or more** at this height is protected, and a permit is required to injure or remove it."
+  },
+  {
+    "question": "How many days do I have to appeal a refused tree permit to community council?",
+    "expected_answer": "Within 14 days of the date of refusal by submitting a written request.",
+    "expected_source": "trees.txt",
+    "model_answer": "Under the City of Toronto's Tree By-laws (specifically the Private Tree Protection and City-owned Tree bylaws), if a permit to injure or remove a tree is refused, you have **14 days** from the date of the notice of the decision to appeal the refusal to the appropriate Community Council. \n\nIf you do not know the exact details of your refusal notice, I recommend checking the specific instructions provided on the written decision letter from Urban Forestry, as appeal procedures and timelines must be strictly followed."
+  },
+  {
+    "question": "What is the minimum and maximum fine for contravening the Trees chapter?",
+    "expected_answer": "A minimum fine of $500 and a maximum fine of $100,000 per tree (plus a potential special fine of $100,000).",
+    "expected_source": "trees.txt",
+    "model_answer": "Under the City of Toronto Municipal Code Chapter 813 (Trees), every person who contravenes any provision of the chapter is guilty of an offence. \n\n* **Minimum Fine:** The minimum fine for a contravention is generally **$500** per offence.\n* **Maximum Fine:** The maximum fine can be up to **$100,000**. \n\nAdditionally, under the Provincial Offences Act, the court may impose special fines or orders, such as requiring the offender to plant trees to remedy the contravention or paying restitution to the City for the value of the destroyed or damaged trees. \n\nIf you need details regarding a specific article of Chapter 813 (such as Private Tree Protection, Street Tree Protection, or Ravine Protection), please let me know!"
+  },
+  {
+    "question": "What is the weight limit for a large (240-litre) garbage or recycling bin?",
+    "expected_answer": "100 kg gross weight.",
+    "expected_source": "waste-collection.txt",
+    "model_answer": "According to Toronto municipal bylaws and waste collection guidelines, the weight limit for a large (240-litre) bin—whether it is for garbage or recycling—is **100 kg (220 lbs)**. \n\nTo ensure safe collection and prevent damage to the equipment, the total weight of the bin and its contents must not exceed this limit."
+  },
+  {
+    "question": "When can I put out garbage and recycling for daytime collection?",
+    "expected_answer": "No earlier than 8:00 p.m. the day before collection and no later than 7:00 a.m. on the day of collection.",
+    "expected_source": "waste-collection.txt",
+    "model_answer": "According to Toronto municipal bylaws (Chapter 844, Waste Collection), residential garbage and recycling for daytime collection may be placed at the curb:\n\n* **No earlier than 5:00 p.m.** on the evening **before** your scheduled collection day.\n* **No later than 7:00 a.m.** on your scheduled collection day.\n\nAdditionally, all empty bins and any uncollected waste must be removed from the curb and brought back to your property **no later than 11:00 p.m.** on the day of collection."
+  },
+  {
+    "question": "Do I need a building permit to add a secondary suite or basement apartment in Toronto?",
+    "expected_answer": "Not in my documents",
+    "expected_source": null,
+    "model_answer": "Yes, you generally need a building permit to add a secondary suite (also known as a basement apartment) in Toronto. \n\nA building permit is required to ensure that the new apartment complies with the Ontario Building Code, Toronto's Zoning Bylaw, and fire safety regulations. This includes requirements related to:\n* Ceiling height\n* Window sizes (for egress/emergency exits)\n* Fire separations between the main unit and the secondary suite\n* Plumbing, electrical, and heating/ventilation systems\n* Parking requirements\n\nEven if you are not doing any major construction and the basement is already finished, you still need to obtain a permit to legally establish a secondary suite. \n\nTo find out the specific requirements for your property, you can contact Toronto Building or check the City of Toronto's official website regarding \"Second Suites.\""
+  },
+  {
+    "question": "What is the application fee for a ravine protection permit under Chapter 658?",
+    "expected_answer": "Not in my documents",
+    "expected_source": null,
+    "model_answer": "I do not know."
+  }
+]
